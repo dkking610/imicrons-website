@@ -59,10 +59,10 @@ This project does not require any private API keys or secrets.
 Optional public setting:
 
 ```env
-NEXT_PUBLIC_SITE_URL=https://your-domain.com
+NEXT_PUBLIC_SITE_URL=https://imicrons-website-git-main-shinnydhinesh-gmailcoms-projects.vercel.app
 ```
 
-Use this value for the production domain so canonical links, Open Graph URLs, `robots.txt`, and `sitemap.xml` are generated correctly. Before connecting a custom domain, you can set it to your Vercel production URL. After the custom domain is connected, update it to the final domain and redeploy.
+Use this value for the production domain so canonical links, Open Graph URLs, `robots.txt`, and `sitemap.xml` are generated correctly. The project falls back to `https://imicrons-website-git-main-shinnydhinesh-gmailcoms-projects.vercel.app` when this variable is not set. After the custom domain is connected, update it to the final domain and redeploy.
 
 Copy `.env.example` to `.env.local` for local testing if needed. Do not commit real `.env` files.
 
@@ -117,7 +117,7 @@ Replace `NEXT_PUBLIC_SITE_URL` when the final domain is available.
 - If dependencies behave strangely, remove `node_modules` and run `npm install` again.
 - If a production build looks stale, remove `.next` and run `npm run build` again.
 - If port 3000 is already in use, stop the existing server or run Next.js on another port.
-- If metadata still shows `https://your-domain.com`, set `NEXT_PUBLIC_SITE_URL` in Vercel and redeploy.
+- If metadata still shows the previous domain, set `NEXT_PUBLIC_SITE_URL` in Vercel and redeploy.
 
 ## Pre-Launch Checklist
 
