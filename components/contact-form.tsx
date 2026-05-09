@@ -79,10 +79,10 @@ export function ContactForm() {
   };
 
   const fieldClass =
-    "min-h-[52px] rounded-2xl border border-forest/10 bg-white/80 px-4 py-3 text-forest outline-none transition placeholder:text-forest/35 focus:border-teal focus:ring-4 focus:ring-teal/10";
+    "min-h-[52px] w-full min-w-0 rounded-2xl border border-forest/10 bg-white/80 px-4 py-3 text-forest outline-none transition placeholder:text-forest/35 focus:border-teal focus:ring-4 focus:ring-teal/10";
 
   return (
-    <form onSubmit={submit} noValidate className="grid gap-4 rounded-[2rem] border border-white/70 bg-white/80 p-4 shadow-soft backdrop-blur md:grid-cols-2 md:p-6">
+    <form onSubmit={submit} noValidate className="grid w-full min-w-0 gap-4 rounded-[2rem] border border-white/70 bg-white/80 p-4 shadow-soft backdrop-blur md:grid-cols-2 md:p-6">
       <Field label="Full Name" id="fullName" error={errors.fullName}>
         <input
           id="fullName"
@@ -168,7 +168,7 @@ export function ContactForm() {
 
       <button
         type="submit"
-        className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full bg-[#128c7e] px-6 py-4 font-extrabold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-[#0f766e] md:col-span-2"
+        className="inline-flex min-h-14 w-full min-w-0 items-center justify-center gap-2 rounded-full bg-[#128c7e] px-5 py-4 text-center font-extrabold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-[#0f766e] md:col-span-2 md:px-6"
       >
         <Send className="h-4 w-4" aria-hidden="true" />
         Submit via WhatsApp
@@ -191,7 +191,7 @@ function Field({
   children: React.ReactNode;
 }) {
   return (
-    <div className={`grid gap-2 ${className}`}>
+    <div className={`grid min-w-0 gap-2 ${className}`}>
       <label htmlFor={id} className="text-sm font-extrabold text-forest">
         {label} <span className="text-coral">*</span>
       </label>

@@ -80,16 +80,16 @@ export default function Home() {
         <section id="about" className="relative overflow-hidden bg-forest py-20 text-white md:py-28">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(204,251,241,0.18),transparent_28%),radial-gradient(circle_at_85%_70%,rgba(199,146,43,0.16),transparent_30%),linear-gradient(135deg,rgba(255,255,255,0.04),transparent_45%)]" />
           <div className="absolute inset-0 opacity-[0.08] bg-[linear-gradient(rgba(255,255,255,0.8)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.8)_1px,transparent_1px)] bg-[size:48px_48px]" />
-          <div className="section-shell relative grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr]">
+          <div className="section-shell relative grid min-w-0 items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
             <Reveal>
-              <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/10 p-6 shadow-glow backdrop-blur">
-                <div className="relative grid min-h-72 place-items-center overflow-hidden rounded-[1.5rem] bg-white/92 p-8">
+              <div className="relative min-w-0 overflow-hidden rounded-[2rem] border border-white/15 bg-white/10 p-4 shadow-glow backdrop-blur sm:p-6">
+                <div className="relative grid min-h-56 place-items-center overflow-hidden rounded-[1.5rem] bg-white/92 p-5 sm:min-h-72 sm:p-8">
                   <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(15,118,110,0.12),transparent_30%),radial-gradient(circle_at_78%_74%,rgba(199,146,43,0.14),transparent_34%)]" />
-                  <BrandLogo className="relative h-auto w-80" showTagline />
+                  <BrandLogo className="relative h-auto w-56 sm:w-72 md:w-80" showTagline />
                 </div>
                 <div className="mt-5 grid grid-cols-2 gap-3">
                   {["Practical", "Project-led", "Mentored", "Career-focused"].map((item) => (
-                    <div key={item} className="rounded-2xl bg-white/10 p-4 text-sm font-black">
+                    <div key={item} className="rounded-2xl bg-white/10 p-3 text-sm font-black sm:p-4">
                       {item}
                     </div>
                   ))}
@@ -101,10 +101,10 @@ export default function Home() {
               <p className="mb-4 inline-flex rounded-full bg-white/10 px-4 py-2 text-xs font-black uppercase tracking-[0.18em] text-mint">
                 About imicrons
               </p>
-              <h2 className="font-display text-[clamp(2.2rem,6vw,4.5rem)] font-black leading-[0.96] tracking-[-0.055em]">
+              <h2 className="font-display text-[2.25rem] font-black leading-[1.04] tracking-[-0.025em] sm:text-5xl sm:leading-[1] sm:tracking-[-0.04em] lg:text-[4.5rem] lg:leading-[0.96] lg:tracking-[-0.055em]">
                 Practical training for future tech professionals.
               </h2>
-              <div className="mt-6 grid gap-5 text-lg leading-8 text-white/75">
+              <div className="mt-6 grid gap-5 text-base leading-7 text-white/75 sm:text-lg sm:leading-8">
                 <p>
                   imicrons empowers the next generation of tech professionals with industry-ready skills and
                   real-world experience. The program is built for students and graduates who want structured,
@@ -220,39 +220,39 @@ export default function Home() {
         <section id="register" className="relative overflow-hidden bg-forest py-20 text-white md:py-28">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(204,251,241,0.18),transparent_32%),radial-gradient(circle_at_80%_10%,rgba(199,146,43,0.18),transparent_26%),linear-gradient(135deg,rgba(255,255,255,0.05),transparent_48%)]" />
           <div className="absolute inset-0 opacity-[0.07] bg-[linear-gradient(rgba(255,255,255,0.8)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.8)_1px,transparent_1px)] bg-[size:46px_46px]" />
-          <div className="section-shell relative grid items-start gap-10 lg:grid-cols-[0.85fr_1.15fr]">
+          <div className="section-shell relative grid min-w-0 items-start gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
             <Reveal>
               <p className="mb-4 inline-flex rounded-full bg-white/10 px-4 py-2 text-xs font-black uppercase tracking-[0.18em] text-mint">
                 Get Started
               </p>
-              <h2 className="font-display text-[clamp(2.2rem,6vw,4.6rem)] font-black leading-[0.96] tracking-[-0.055em]">
+              <h2 className="font-display text-[2.25rem] font-black leading-[1.04] tracking-[-0.025em] sm:text-5xl sm:leading-[1] sm:tracking-[-0.04em] lg:text-[4.6rem] lg:leading-[0.96] lg:tracking-[-0.055em]">
                 Register now and start your software career journey.
               </h2>
-              <p className="mt-6 text-lg leading-8 text-white/75">
+              <p className="mt-6 text-base leading-7 text-white/75 sm:text-lg sm:leading-8">
                 Take the first step towards your dream tech career. Submit your details and the imicrons team
                 will receive your registration through WhatsApp.
               </p>
               <div className="mt-8 grid gap-3 sm:grid-cols-2">
-                <ButtonLink href={phoneHref} variant="outline" size="lg" className="gap-2">
+                <ButtonLink href={phoneHref} variant="outline" size="lg" className="w-full gap-2">
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   Call Now
                 </ButtonLink>
-                <ButtonLink href={whatsappHref} variant="outline" size="lg" target="_blank" rel="noopener noreferrer" className="gap-2">
+                <ButtonLink href={whatsappHref} variant="outline" size="lg" target="_blank" rel="noopener noreferrer" className="w-full gap-2">
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
                   WhatsApp Us
                 </ButtonLink>
               </div>
 
-              <div id="contact" className="mt-8 rounded-[1.75rem] border border-white/15 bg-white/10 p-5 backdrop-blur">
+              <div id="contact" className="mt-8 min-w-0 rounded-[1.75rem] border border-white/15 bg-white/10 p-5 backdrop-blur">
                 <h3 className="font-display text-xl font-black">Contact information</h3>
                 <div className="mt-4 grid gap-3 text-white/75">
-                  <a href={phoneHref} className="flex items-center gap-3 font-bold transition hover:text-white">
+                  <a href={phoneHref} className="flex min-w-0 items-center gap-3 font-bold transition hover:text-white">
                     <Phone className="h-5 w-5 text-mint" aria-hidden="true" />
-                    {phoneDisplay}
+                    <span>{phoneDisplay}</span>
                   </a>
-                  <p className="flex items-center gap-3 font-bold">
+                  <p className="flex min-w-0 items-center gap-3 font-bold">
                     <MapPin className="h-5 w-5 text-mint" aria-hidden="true" />
-                    {location}
+                    <span>{location}</span>
                   </p>
                 </div>
               </div>
@@ -324,10 +324,10 @@ function SectionHeading({
       <p className="mb-4 inline-flex rounded-full bg-mint/60 px-4 py-2 text-xs font-black uppercase tracking-[0.18em] text-teal">
         {eyebrow}
       </p>
-      <h2 className="font-display text-[clamp(2.1rem,5vw,4.2rem)] font-black leading-[1] tracking-[-0.055em] text-ink">
+      <h2 className="font-display text-[2.15rem] font-black leading-[1.05] tracking-[-0.025em] text-ink sm:text-5xl sm:leading-[1] sm:tracking-[-0.04em] lg:text-[4.2rem] lg:tracking-[-0.055em]">
         {title}
       </h2>
-      <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-forest/68">{description}</p>
+      <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-forest/68 sm:text-lg sm:leading-8">{description}</p>
     </Reveal>
   );
 }

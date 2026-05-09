@@ -38,7 +38,7 @@ export function SiteHeader() {
   }, [open]);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/60 bg-[#fbfffd]/78 shadow-[0_1px_0_rgba(255,255,255,0.6)] backdrop-blur-2xl">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-forest/10 bg-[#fbfffd]/95 shadow-[0_1px_0_rgba(255,255,255,0.75)] backdrop-blur-2xl">
       <div className="mx-auto flex h-20 w-full max-w-[1180px] items-center gap-4 px-4 sm:px-6 lg:gap-5 lg:px-0">
         <Link
           href="#home"
