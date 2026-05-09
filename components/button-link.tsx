@@ -20,7 +20,7 @@ const variants = {
 
 const sizes = {
   md: "min-h-11 px-5 py-3 text-sm",
-  lg: "min-h-[52px] px-6 py-4 text-base"
+  lg: "min-h-[52px] px-5 py-4 text-base sm:px-6"
 };
 
 export function ButtonLink({
@@ -31,7 +31,7 @@ export function ButtonLink({
   className = "",
   ...props
 }: ButtonLinkProps) {
-  const classes = `inline-flex items-center justify-center rounded-full font-extrabold leading-none transition duration-300 focus-visible:outline focus-visible:outline-4 focus-visible:outline-teal/25 ${variants[variant]} ${sizes[size]} ${className}`;
+  const classes = `inline-flex max-w-full items-center justify-center rounded-full text-center font-extrabold leading-none transition duration-300 focus-visible:outline focus-visible:outline-4 focus-visible:outline-teal/25 ${variants[variant]} ${sizes[size]} ${className}`;
 
   if (href.startsWith("#") || href.startsWith("/")) {
     return (

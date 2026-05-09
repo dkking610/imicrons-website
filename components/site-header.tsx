@@ -39,11 +39,11 @@ export function SiteHeader() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/60 bg-[#fbfffd]/78 shadow-[0_1px_0_rgba(255,255,255,0.6)] backdrop-blur-2xl">
-      <div className="mx-auto flex h-20 w-[min(1180px,calc(100%_-_32px))] items-center gap-5">
+      <div className="mx-auto flex h-20 w-full max-w-[1180px] items-center gap-4 px-4 sm:px-6 lg:gap-5 lg:px-0">
         <Link
           href="#home"
           aria-label="imicrons home"
-          className="relative z-10 flex h-12 w-44 shrink-0 items-center"
+          className="relative z-10 flex h-12 w-40 shrink-0 items-center sm:w-44"
         >
           <BrandLogo className="h-12 w-auto" />
         </Link>
@@ -101,7 +101,7 @@ export function SiteHeader() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.22 }}
-            className="mx-auto mb-4 grid w-[min(520px,calc(100%_-_32px))] gap-2 rounded-[1.75rem] border border-white/70 bg-white/92 p-3 shadow-glow backdrop-blur-2xl lg:hidden"
+            className="mx-4 mb-4 grid gap-2 rounded-[1.75rem] border border-white/70 bg-white/92 p-3 shadow-glow backdrop-blur-2xl sm:mx-auto sm:w-[min(520px,calc(100%_-_32px))] lg:hidden"
           >
             {navLinks.map((link) => (
               <Link

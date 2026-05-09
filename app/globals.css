@@ -24,6 +24,15 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+a,
+p,
+h1,
+h2,
+h3,
+span {
+  overflow-wrap: break-word;
+}
+
 ::selection {
   background: rgba(15, 118, 110, 0.18);
 }
